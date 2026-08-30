@@ -1,6 +1,8 @@
 # Arquitecturas de Software (ARSW)
 
-Repositorio general del curso. Para saber cómo aprovecharlo, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
+Repositorio general del curso Arquitecturas de Software, que agrupa —mediante submódulos de git— las actividades académicas (trabajos en clase, tareas, talleres, laboratorios y parcial) y el proyecto del curso.
+
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
 ## Estructura del proyecto
 
