@@ -22,13 +22,13 @@
 	path = Parciales/Parcial-T1-ARSW
 	url = https://github.com/JuanGuayazanC/Parcial-T1-ARSW.git
 	branch = main
-[submodule "Laboratorios/Lab_SnakeRace-Java21"]
-	path = Laboratorios/Lab_SnakeRace-Java21
-	url = https://github.com/JuanGuayazanC/Lab_SnakeRace-Java21.git
+[submodule "Laboratorios/Lab_SnakeRace-Java21-ARSW"]
+	path = Laboratorios/Lab_SnakeRace-Java21-ARSW
+	url = https://github.com/JuanGuayazanC/Lab_SnakeRace-Java21-ARSW.git
 	branch = main
-[submodule "Laboratorios/wait-notify-excercise"]
-	path = Laboratorios/wait-notify-excercise
-	url = https://github.com/JuanGuayazanC/wait-notify-excercise.git
+[submodule "Laboratorios/wait-notify-excercise-ARSW"]
+	path = Laboratorios/wait-notify-excercise-ARSW
+	url = https://github.com/JuanGuayazanC/wait-notify-excercise-ARSW.git
 	branch = master
 [submodule "Laboratorios/BarrierSyncProblem-ARSW"]
 	path = Laboratorios/BarrierSyncProblem-ARSW
@@ -82,13 +82,13 @@
 	path = Proyectos/RaceFlow/raceflow-observability
 	url = https://github.com/RaceFlowECI/raceflow-observability.git
 	branch = main
-[submodule "Laboratorios/BluePrints/Lab_P1_BluePrints_Java21_API"]
-	path = Laboratorios/BluePrints/Lab_P1_BluePrints_Java21_API
-	url = https://github.com/JuanGuayazanC/Lab_P1_BluePrints_Java21_API.git
+[submodule "Laboratorios/BluePrints/Lab_P1_BluePrints_Java21_API-ARSW"]
+	path = Laboratorios/BluePrints/Lab_P1_BluePrints_Java21_API-ARSW
+	url = https://github.com/JuanGuayazanC/Lab_P1_BluePrints_Java21_API-ARSW.git
 	branch = main
-[submodule "Laboratorios/BluePrints/Lab_P4_BluePrints_RealTime-Sokets"]
-	path = Laboratorios/BluePrints/Lab_P4_BluePrints_RealTime-Sokets
-	url = https://github.com/JuanGuayazanC/Lab_P4_BluePrints_RealTime-Sokets.git
+[submodule "Laboratorios/BluePrints/Lab_P4_BluePrints_RealTime-Sokets-ARSW"]
+	path = Laboratorios/BluePrints/Lab_P4_BluePrints_RealTime-Sokets-ARSW
+	url = https://github.com/JuanGuayazanC/Lab_P4_BluePrints_RealTime-Sokets-ARSW.git
 	branch = main
 [submodule "Laboratorios/BluePrints/example-backend-socketio-node-"]
 	path = Laboratorios/BluePrints/example-backend-socketio-node-
